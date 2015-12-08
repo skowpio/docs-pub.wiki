@@ -49,6 +49,7 @@ cd /drives/d/ISO/PACKER/
 From any path - note that by deafult path from where the box will be run will be mount to vagrant box. 
 
 vagrant init cents7-clean
+
 vagrant up
 
 **7. DO NOT PUT THIS BOX WITH USER VAGRANT AND PASS VAGRANT INTO PROD.**
