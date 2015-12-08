@@ -52,7 +52,20 @@ vagrant init cents7-clean
 
 vagrant up
 
-**7. DO NOT PUT THIS BOX WITH USER VAGRANT AND PASS VAGRANT INTO PROD.**
+**7. Enable GUI**
+In Vagrantfile 
+
+     config.vm.provider "virtualbox" do |vb|.
+     vb.gui = true.
+     end
+
+**8. Rebuild box with changes made when it was running**
+
+    vagrant package --base deployer_default_1449614430564_65692 --output deployer-dev-2
+
+base name comes from:  C:\Users\pskowron\VirtualBox VMs
+
+**DO NOT PUT THIS BOX WITH USER VAGRANT AND PASS VAGRANT INTO PROD.**
 
 TODO: 
 - check why vagrant don't like key auth 
