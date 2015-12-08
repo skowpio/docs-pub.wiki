@@ -35,22 +35,24 @@ Fetch packer def file:
 wget https://raw.githubusercontent.com/skowpio/docs-pub/master/PACKER/centos7_clean/centos7.json -O /drives/d/ISO/PACKER/centos7.json
 
 **4. Build the box**
-cd /drives/d/ISO/PACKER/
+    cd /drives/d/ISO/PACKER/
  
- PACKER_LOG=1 packer build centos7.json
+    PACKER_LOG=1 packer build centos7.json
 
  or in without debug
- packer build centos7.json
 
-**5. Register vbox** 
- vagrant  box add centos7-clean builds/virtualbox-centos7.box
+    packer build centos7.json
+
+**5. Register vbox**
+ 
+    vagrant  box add centos7-clean builds/virtualbox-centos7.box
 
 **6. Run** 
 From any path - note that by deafult path from where the box will be run will be mount to vagrant box. 
 
-vagrant init cents7-clean
+    vagrant init cents7-clean
 
-vagrant up
+    vagrant up
 
 **7. Enable GUI**
 In Vagrantfile 
